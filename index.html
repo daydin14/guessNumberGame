@@ -13,7 +13,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description"
     content="A simple number guessing game. Choose a range and see how quickly you can find the number." />
+  <meta name="theme-color" content="#eef2fa" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" type="image/png" href="icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
   <link rel="stylesheet" href="style.css" />
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('service-worker.js').catch(() => {})
+      })
+    }
+  </script>
   <script src="script.js" defer></script>
   <title>Guess the Number</title>
 </head>
